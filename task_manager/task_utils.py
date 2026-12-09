@@ -37,5 +37,4 @@ def calculate_progress(tasks=tasks):
     for task in tasks:
         if task.get("completed", True):
             progress+=1
-            print(f"{task} \n")
     return progress
