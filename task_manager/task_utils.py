@@ -15,7 +15,7 @@ def add_task(title, description, due_date):
         "description":description, 
         "due_date": due_date,
         "completed": False})
-    print(f"Task added successfully! \n {tasks} \n")
+    print(f"Task added successfully! {tasks}")
     
 # Implement mark_task_as_complete function
 def mark_task_as_complete(index, tasks=tasks):
@@ -29,7 +29,7 @@ def mark_task_as_complete(index, tasks=tasks):
 def view_pending_tasks(tasks=tasks):
     for task in tasks:
         if not task.get("completed", False):
-            print(f"{task} \n")
+            print(f"{task}")
 
 # Implement calculate_progress function
 def calculate_progress(tasks=tasks):
@@ -37,4 +37,5 @@ def calculate_progress(tasks=tasks):
     for task in tasks:
         if task.get("completed", True):
             progress+=1
-    return progress
+            print(progress)
+    # return progress
