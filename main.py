@@ -29,7 +29,7 @@ def main():
         elif choice == 3:
             task_utils.view_pending_tasks()
         elif choice == 4:
-            task_utils.calculate_progress()
+            task_utils.calculate_progress
         elif choice == 5:
             print("Exiting the program...")
             break
